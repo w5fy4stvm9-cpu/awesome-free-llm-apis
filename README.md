@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [mnfst](https://github.com/mnfst) project's [awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original CC0-1.0 license is kept unchanged.
+
 <h1 align="center">
 	<a href="https://github.com/mnfst/awesome-free-llm-apis">
 		<img src="media/awesome-free-llm-apis.png" width="500" alt="Awesome Free LLM APIs">
